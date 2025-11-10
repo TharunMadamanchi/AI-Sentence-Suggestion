@@ -1,0 +1,99 @@
+/* Container */
+.app-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Heading */
+.app-container h1 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+}
+
+/* Input Box */
+.input-box {
+  width: 100%;
+  min-height: 120px;
+  padding: 1rem;
+  font-size: 1.1rem;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  resize: none;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: #61dafb;
+  box-shadow: 0 0 8px rgba(97, 218, 251, 0.3);
+}
+
+/* Loading */
+.loading {
+  margin-top: 1rem;
+  font-size: 1rem;
+  color: #666;
+  font-style: italic;
+}
+
+/* Suggestion Box */
+.suggestion-box {
+  margin-top: 1rem;
+  width: 100%;
+  padding: 1rem;
+  background-color: #eaf6ff;
+  border-left: 4px solid #61dafb;
+  font-size: 1rem;
+  color: #333;
+  border-radius: 6px;
+  text-align: left;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Apply Button */
+.apply-btn {
+  background-color: #61dafb;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s ease;
+}
+
+.apply-btn:hover {
+  background-color: #21a1f1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .app-container {
+    padding: 1rem;
+  }
+
+  .input-box {
+    font-size: 1rem;
+  }
+
+  .suggestion-box {
+    font-size: 0.95rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .apply-btn {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+}
